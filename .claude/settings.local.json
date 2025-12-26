@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:docs.cloud.google.com)",
-      "Bash(pnpm dev)"
+      "Bash(pnpm dev)",
+      "Bash(git config:*)",
+      "Bash(git push:*)"
     ]
   }
 }
